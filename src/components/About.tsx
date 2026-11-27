@@ -78,7 +78,7 @@ export default function About() {
                     <a href={`tel:${profile.phone}`} className="text-gray-300 hover:text-white">{profile.phone}</a>
                   </div>
                   <div className="flex gap-4 pt-2">
-                    <a href={profile.cv} download className="flex items-center gap-2 text-xs font-bold text-brand-400 hover:text-brand-300 transition-colors">
+                    <a href={profile.cv} download="Sudipto_Das_CV.pdf" className="flex items-center gap-2 text-xs font-bold text-brand-400 hover:text-brand-300 transition-colors">
                       <Download size={16} strokeWidth={2} /> CV
                     </a>
                   </div>

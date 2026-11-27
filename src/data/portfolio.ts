@@ -10,7 +10,7 @@ export type Project = {
   tech: string[];
   liveUrl?: string;
   repoUrl?: string;
-  github: string;
+  github?: string;
   live: string;
   image: string;
   gallery: string[];
@@ -225,6 +225,59 @@ export const portfolioData: PortfolioData = {
     },
   ],
   projects: [
+    {
+      id: 'moubon',
+      slug: 'moubon',
+      name: 'Moubon — Cinematic Brand Storytelling & E-commerce Website',
+      category: 'Cinematic Brand Storytelling & E-commerce',
+      period: '2026',
+      description:
+        'A cinematic and responsive brand website for Sundarbans wild honey, combining immersive visual storytelling with an interactive e-commerce frontend.',
+      overview:
+        'Moubon is a cinematic brand website for Sundarbans wild honey. It features six scroll-driven storytelling scenes, an animated river journey with boat movement, honeybee animations and metallic Bengali typography, an interactive honey jar filling animation, and a product showcase with shopping cart and checkout — fully responsive across desktop, tablet, and mobile, deployed on Vercel.',
+      role: 'Frontend Development & Production Deployment',
+      tech: ['HTML5', 'CSS3', 'Vanilla JavaScript', 'Canvas API', 'Vite', 'Node.js', 'Git', 'GitHub', 'Vercel'],
+      liveUrl: 'https://moubon-honey.vercel.app',
+      repoUrl: 'https://github.com/sudipto224/moubon-cinematic-v13-5-7',
+      github: 'https://github.com/sudipto224/moubon-cinematic-v13-5-7',
+      live: 'https://moubon-honey.vercel.app',
+      image: '/images/projects/live-screenshots/moubon/01-hero.png',
+      gallery: [
+        '/images/projects/live-screenshots/moubon/01-hero.png',
+        '/images/projects/live-screenshots/moubon/02-river-journey.png',
+        '/images/projects/live-screenshots/moubon/03-honey-jar.png',
+        '/images/projects/live-screenshots/moubon/04-product-gallery.png',
+      ],
+      featured: true,
+      approach:
+        'A frontend-focused cinematic brand site built with HTML5, CSS3, and Vanilla JavaScript, using the Canvas API for honeybee animations and the interactive jar-filling effect. Vite powers the build tooling and local development, Node.js supports scripting, and the site is versioned with Git/GitHub and deployed to Vercel. The experience is built around six scroll-driven storytelling scenes with an animated river journey, metallic Bengali typography, and a full e-commerce product cart and checkout flow.',
+      features: [
+        'Six scroll-driven cinematic storytelling scenes',
+        'Animated river journey and boat movement',
+        'Honeybee animations and metallic Bengali typography',
+        'Interactive honey jar filling animation',
+        'Product showcase, shopping cart and checkout interface',
+        'Responsive desktop, tablet and mobile design',
+        'Production deployment on Vercel',
+      ],
+      challenges: [
+        {
+          title: 'Smooth scroll-driven cinematic scenes',
+          description: 'Six storytelling scenes must transition fluidly as the user scrolls, with synchronized river and boat animation.',
+          solution: 'Used scroll-driven CSS and JavaScript with requestAnimationFrame to coordinate scene reveals, river movement, and boat position in sync with scroll progress.',
+        },
+        {
+          title: 'Canvas-based honeybee and jar-fill animations',
+          description: 'Honeybee swarms and the progressive jar-filling effect need performant, frame-by-frame rendering without blocking the UI.',
+          solution: 'Implemented the bee animations and jar-fill effect using the HTML5 Canvas API, rendering only within the active viewport and throttling frames for performance.',
+        },
+        {
+          title: 'Responsive cinematic layouts across devices',
+          description: 'Cinematic illustration-heavy scenes must look great on desktop, tablet, and mobile without breaking the visual composition.',
+          solution: 'Built a mobile-first responsive layout with fluid typography, scalable vector-style illustrations, and media-query adjustments so storytelling scenes reflow cleanly at every breakpoint.',
+        },
+      ],
+    },
     {
       id: 'khulna-turf',
       slug: 'khulna-turf',

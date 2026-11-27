@@ -26,9 +26,9 @@ export default function Projects() {
             <h2 className="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight tracking-tight">
               Featured <span className="text-brand-400 italic">projects.</span>
             </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto leading-relaxed">
-              Four projects — a turf booking system, an e-commerce platform, an AI quiz system, and a creative crest generator.
-            </p>
+              <p className="text-gray-400 max-w-2xl mx-auto leading-relaxed">
+                Five projects — a turf booking system, an e-commerce platform, an AI quiz system, a creative crest generator, and a cinematic brand storytelling site.
+              </p>
           </motion.div>
         </div>
 
